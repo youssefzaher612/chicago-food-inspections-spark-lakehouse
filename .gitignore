@@ -1,20 +1,28 @@
-﻿# All generated datasets and Spark outputs
-data/
-spark-warehouse/
+# Generated data and local Spark warehouse
+/data/
+/spark-warehouse/
 
-# Keep directory structure placeholders if needed
-!data/**/.gitkeep
+# Parquet and Delta output files, wherever a script may place them
+*.parquet
+*.delta
+*.crc
+_delta_log/
+
+# Temporary and checkpoint output
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log.tmp
+metastore_db/
+derby.log
+.sparkStaging/
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-
-# Spark temporary files
-metastore_db/
-derby.log/
-.sparkStaging/
 
 # IDE and OS
 .vscode/
@@ -26,3 +34,8 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+
+# Downloaded source datasets
+*.csv
