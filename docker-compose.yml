@@ -1,0 +1,47 @@
+services:
+  chicago-spark-master:
+    image: apache/spark:3.5.10-scala2.12-java11-python3-r-ubuntu
+    container_name: chicago-spark-master
+    hostname: chicago-spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - chicago-spark-master
+      - --port
+      - "7077"
+      - --webui-port
+      - "8080"
+    ports:
+      - "7078:7077"
+      - "8092:8080"
+    volumes:
+      - ./:/workspace/chicago-food-inspections
+    networks:
+      - chicago-network
+    restart: unless-stopped
+
+  chicago-spark-worker:
+    image: apache/spark:3.5.10-scala2.12-java11-python3-r-ubuntu
+    container_name: chicago-spark-worker
+    hostname: chicago-spark-worker
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - --cores
+      - "1"
+      - --memory
+      - 1g
+      - spark://chicago-spark-master:7077
+    volumes:
+      - ./:/workspace/chicago-food-inspections
+    depends_on:
+      - chicago-spark-master
+    networks:
+      - chicago-network
+    restart: unless-stopped
+
+networks:
+  chicago-network:
+    external: true
+    name: docker-hadoop_default

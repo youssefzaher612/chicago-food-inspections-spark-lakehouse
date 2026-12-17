@@ -1,0 +1,100 @@
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /tmp/.ivy2/cache
+The jars for the packages stored in: /tmp/.ivy2/jars
+io.delta#delta-spark_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0e2d30fc-6737-4af2-987f-a7b68a715880;1.0
+	confs: [default]
+	found io.delta#delta-spark_2.12;3.3.2 in central
+	found io.delta#delta-storage;3.3.2 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+:: resolution report :: resolve 146ms :: artifacts dl 6ms
+	:: modules in use:
+	io.delta#delta-spark_2.12;3.3.2 from central in [default]
+	io.delta#delta-storage;3.3.2 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   3   |   0   |   0   |   0   ||   3   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0e2d30fc-6737-4af2-987f-a7b68a715880
+	confs: [default]
+	0 artifacts copied, 3 already retrieved (0kB/7ms)
+26/12/17 17:09:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/17 17:09:03 INFO SparkContext: Running Spark version 3.5.10
+26/12/17 17:09:03 INFO SparkContext: OS info Linux, 6.18.54.1-microsoft-standard-WSL2, amd64
+26/12/17 17:09:03 INFO SparkContext: Java version 11.0.33
+26/12/17 17:09:03 INFO ResourceUtils: ==============================================================
+26/12/17 17:09:03 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/17 17:09:03 INFO ResourceUtils: ==============================================================
+26/12/17 17:09:03 INFO SparkContext: Submitted application: ChicagoFoodInspections-Silver
+26/12/17 17:09:03 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/17 17:09:03 INFO ResourceProfile: Limiting resource is cpu
+26/12/17 17:09:03 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/17 17:09:03 INFO SecurityManager: Changing view acls to: spark
+26/12/17 17:09:03 INFO SecurityManager: Changing modify acls to: spark
+26/12/17 17:09:03 INFO SecurityManager: Changing view acls groups to: 
+26/12/17 17:09:03 INFO SecurityManager: Changing modify acls groups to: 
+26/12/17 17:09:03 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/17 17:09:03 INFO Utils: Successfully started service 'sparkDriver' on port 42383.
+26/12/17 17:09:03 INFO SparkEnv: Registering MapOutputTracker
+26/12/17 17:09:03 INFO SparkEnv: Registering BlockManagerMaster
+26/12/17 17:09:03 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/17 17:09:03 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/17 17:09:03 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/17 17:09:03 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-b36c0f0a-87e5-4fc2-9fc0-c6289467a573
+26/12/17 17:09:03 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+26/12/17 17:09:03 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/17 17:09:03 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/17 17:09:03 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/17 17:09:04 INFO SparkContext: Added JAR file:///tmp/.ivy2/jars/io.delta_delta-spark_2.12-3.3.2.jar at spark://chicago-spark-master:42383/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO SparkContext: Added JAR file:///tmp/.ivy2/jars/io.delta_delta-storage-3.3.2.jar at spark://chicago-spark-master:42383/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO SparkContext: Added JAR file:///tmp/.ivy2/jars/org.antlr_antlr4-runtime-4.9.3.jar at spark://chicago-spark-master:42383/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO SparkContext: Added file file:///tmp/.ivy2/jars/io.delta_delta-spark_2.12-3.3.2.jar at file:///tmp/.ivy2/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: Copying /tmp/.ivy2/jars/io.delta_delta-spark_2.12-3.3.2.jar to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-spark_2.12-3.3.2.jar
+26/12/17 17:09:04 INFO SparkContext: Added file file:///tmp/.ivy2/jars/io.delta_delta-storage-3.3.2.jar at file:///tmp/.ivy2/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: Copying /tmp/.ivy2/jars/io.delta_delta-storage-3.3.2.jar to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-storage-3.3.2.jar
+26/12/17 17:09:04 INFO SparkContext: Added file file:///tmp/.ivy2/jars/org.antlr_antlr4-runtime-4.9.3.jar at file:///tmp/.ivy2/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: Copying /tmp/.ivy2/jars/org.antlr_antlr4-runtime-4.9.3.jar to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/org.antlr_antlr4-runtime-4.9.3.jar
+26/12/17 17:09:04 INFO Executor: Starting executor ID driver on host chicago-spark-master
+26/12/17 17:09:04 INFO Executor: OS info Linux, 6.18.54.1-microsoft-standard-WSL2, amd64
+26/12/17 17:09:04 INFO Executor: Java version 11.0.33
+26/12/17 17:09:04 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/17 17:09:04 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@6f2df965 for default.
+26/12/17 17:09:04 INFO Executor: Fetching file:///tmp/.ivy2/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: /tmp/.ivy2/jars/org.antlr_antlr4-runtime-4.9.3.jar has been previously copied to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/org.antlr_antlr4-runtime-4.9.3.jar
+26/12/17 17:09:04 INFO Executor: Fetching file:///tmp/.ivy2/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: /tmp/.ivy2/jars/io.delta_delta-storage-3.3.2.jar has been previously copied to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-storage-3.3.2.jar
+26/12/17 17:09:04 INFO Executor: Fetching file:///tmp/.ivy2/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: /tmp/.ivy2/jars/io.delta_delta-spark_2.12-3.3.2.jar has been previously copied to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-spark_2.12-3.3.2.jar
+26/12/17 17:09:04 INFO Executor: Fetching spark://chicago-spark-master:42383/jars/io.delta_delta-storage-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO TransportClientFactory: Successfully created connection to chicago-spark-master/172.18.0.4:42383 after 17 ms (0 ms spent in bootstraps)
+26/12/17 17:09:04 INFO Utils: Fetching spark://chicago-spark-master:42383/jars/io.delta_delta-storage-3.3.2.jar to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/fetchFileTemp15201364411280708267.tmp
+26/12/17 17:09:04 INFO Utils: /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/fetchFileTemp15201364411280708267.tmp has been previously copied to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-storage-3.3.2.jar
+26/12/17 17:09:04 INFO Executor: Adding file:/tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-storage-3.3.2.jar to class loader default
+26/12/17 17:09:04 INFO Executor: Fetching spark://chicago-spark-master:42383/jars/io.delta_delta-spark_2.12-3.3.2.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: Fetching spark://chicago-spark-master:42383/jars/io.delta_delta-spark_2.12-3.3.2.jar to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/fetchFileTemp2065866720321228602.tmp
+26/12/17 17:09:04 INFO Utils: /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/fetchFileTemp2065866720321228602.tmp has been previously copied to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-spark_2.12-3.3.2.jar
+26/12/17 17:09:04 INFO Executor: Adding file:/tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/io.delta_delta-spark_2.12-3.3.2.jar to class loader default
+26/12/17 17:09:04 INFO Executor: Fetching spark://chicago-spark-master:42383/jars/org.antlr_antlr4-runtime-4.9.3.jar with timestamp 1797527343394
+26/12/17 17:09:04 INFO Utils: Fetching spark://chicago-spark-master:42383/jars/org.antlr_antlr4-runtime-4.9.3.jar to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/fetchFileTemp1565939160900287215.tmp
+26/12/17 17:09:04 INFO Utils: /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/fetchFileTemp1565939160900287215.tmp has been previously copied to /tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/org.antlr_antlr4-runtime-4.9.3.jar
+26/12/17 17:09:04 INFO Executor: Adding file:/tmp/spark-5ac22601-accf-4d78-bfbb-86a124badb09/userFiles-8bf13d42-6caf-449a-97aa-4c13d1362ec0/org.antlr_antlr4-runtime-4.9.3.jar to class loader default
+26/12/17 17:09:04 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37301.
+26/12/17 17:09:04 INFO NettyBlockTransferService: Server created on chicago-spark-master:37301
+26/12/17 17:09:04 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/17 17:09:04 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, chicago-spark-master, 37301, None)
+26/12/17 17:09:04 INFO BlockManagerMasterEndpoint: Registering block manager chicago-spark-master:37301 with 1048.8 MiB RAM, BlockManagerId(driver, chicago-spark-master, 37301, None)
+26/12/17 17:09:04 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, chicago-spark-master, 37301, None)
+26/12/17 17:09:04 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, chicago-spark-master, 37301, None)
+
+============================================================
+       CHICAGO FOOD INSPECTIONS - SILVER LAYER
+============================================================
+
+Bronze Records: 227,443
+
+------------------------------------------------------------
+                 WRITING SILVER DELTA
+------------------------------------------------------------

@@ -1,0 +1,28 @@
+﻿# All generated datasets and Spark outputs
+data/
+spark-warehouse/
+
+# Keep directory structure placeholders if needed
+!data/**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Spark temporary files
+metastore_db/
+derby.log/
+.sparkStaging/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
